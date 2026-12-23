@@ -149,7 +149,7 @@ python Bargraph_Generator.py
 
 ## Contact
 
-For questions, feedback, or contributions, contact Kenny Walter Diolola. Connect to explore further opportunities to refine and expand this project.
+For questions, feedback, or contributions, contact K**** W***** D*******. Connect to explore further opportunities to refine and expand this project.
 
 ## Web Application
 
